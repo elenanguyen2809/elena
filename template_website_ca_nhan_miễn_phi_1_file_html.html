@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trang cá nhân | Tên của bạn</title>
+  <meta name="description" content="Blog/portfolio chia sẻ bản đồ phát triển tư duy, cảm xúc, tri thức và phương thức tương tác trong xã hội hiện đại." />
+  <meta property="og:title" content="Trang cá nhân | Tên của bạn" />
+  <meta property="og:description" content="Blog/portfolio chia sẻ bản đồ phát triển tư duy, cảm xúc, tri thức và phương thức tương tác trong xã hội hiện đại." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Your+Site+Cover" />
+  <style>
+    :root{
+      --bg:#0b0c10;--card:#111318;--text:#e6e6e6;--muted:#a3a3a3;--accent:#6ee7b7;--border:#1f222a;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,12,16,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+    .links a{margin-left:16px;opacity:.9}
+    .btn{display:inline-block;padding:10px 16px;border:1px solid var(--border);border-radius:12px;background:#13151c}
+    .btn.primary{background:linear-gradient(135deg,#34d399,#22c55e);color:#052e16;border:none}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:56px 0;border-bottom:1px solid var(--border)}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:12px}
+    h1{font-size:40px;line-height:1.2;margin:16px 0 12px}
+    .lead{color:#cfcfcf;font-size:18px;margin-bottom:18px}
+    .hero-card{background:var(--card);padding:20px;border:1px solid var(--border);border-radius:16px}
+    .grid{display:grid;gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+    .muted{color:var(--muted)}
+    .section{padding:40px 0;border-bottom:1px solid var(--border)}
+    .list{display:grid;gap:10px}
+    .footer{padding:24px 0;color:var(--muted);font-size:14px}
+    input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:#0f1117;color:var(--text)}
+    form .row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    .tag{padding:4px 8px;background:#0e1318;border:1px solid var(--border);border-radius:999px;font-size:12px;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:1fr}
+      form .row{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"><span class="dot"></span> <span>Tên của bạn</span></div>
+        <div class="links">
+          <a href="#about">Giới thiệu</a>
+          <a href="#services">Dịch vụ</a>
+          <a href="#writing">Bài viết</a>
+          <a href="#contact" class="btn">Liên hệ</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Blog & Portfolio · Tư duy · Cảm xúc · Tri thức · Tương tác xã hội</span>
+        <h1>Kiến tạo <em>bản đồ</em> tư duy, cảm xúc và tri thức <br/>để sống bền vững trong xã hội hiện đại</h1>
+        <p class="lead">Chia sẻ phân tích, tản văn, framework thực dụng – từ nữ quyền, thất tình thời kỹ thuật số, đến chiến lược vận hành cuộc sống.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn primary" href="#writing">Đọc bài mới</a>
+          <a class="btn" href="#services">Xem tôi giúp gì cho bạn</a>
+        </div>
+        <div class="tags" style="margin-top:14px">
+          <span class="tag">#mindset</span><span class="tag">#philosophy</span><span class="tag">#feminism</span><span class="tag">#society</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 style="margin:0 0 8px">Tuyên ngôn</h3>
+        <p class="muted" style="margin:0">Tôi viết để giúp bạn tiết kiệm thời gian mò mẫm và công sức thử–sai. Mỗi bài là một bản đồ: ngắn gọn, chặt chẽ, có thể áp dụng ngay.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Về tôi</h3>
+          <p>Tôi là [Tên], người viết về bản đồ phát triển tư duy, cảm xúc, tri thức và phương thức tương tác – sống và tồn tại trong xã hội hiện đại.</p>
+          <p class="muted">Sứ mệnh: Biến tri thức phức tạp thành khung hành động tinh gọn.</p>
+        </div>
+        <div class="card">
+          <h3>Blog có gì?</h3>
+          <ul class="list">
+            <li>Phân tích xã hội học & tâm lý học dưới dạng thực dụng.</li>
+            <li>Tản văn – giọng viết thật, trần trụi nhưng giàu chiêm nghiệm.</li>
+            <li>Framework: checklist, canvas, “cầu hành động”.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h3>Dịch vụ / Hợp tác</h3>
+      <div class="grid cols-3">
+        <div class="card">
+          <h4>Tư vấn nội dung</h4>
+          <p class="muted">Xây chiến lược nội dung cá nhân/thương hiệu: định vị, giọng văn, lịch đăng, KPI.</p>
+        </div>
+        <div class="card">
+          <h4>Biên tập & Ghostwriting</h4>
+          <p class="muted">Chuyển ý tưởng thành bài viết chặt chẽ, có trích dẫn và kết cấu học thuật đại chúng.</p>
+        </div>
+        <div class="card">
+          <h4>Workshop</h4>
+          <p class="muted">Tư duy phản biện, viết học thuật đại chúng, an toàn số & đối thoại lành mạnh.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing" class="section">
+      <h3>Bài viết nổi bật</h3>
+      <div class="grid cols-3">
+        <article class="card">
+          <h4>Nữ quyền trên MXH: Ánh sáng & bóng tối</h4>
+          <p class="muted">Từ Chimamanda Adichie đến “nền kinh tế chú ý”. Khi hashtag không đủ để thay đổi.</p>
+          <a href="#" class="btn" aria-label="Đọc bài Nữ quyền trên MXH">Đọc</a>
+        </article>
+        <article class="card">
+          <h4>Thất tình và nghĩa địa tinh thần</h4>
+          <p class="muted">Gogol gặp TikTok: chúng ta có đang sống như “linh hồn chết” kỹ thuật số?</p>
+          <a href="#" class="btn">Đọc</a>
+        </article>
+        <article class="card">
+          <h4>Bản đồ tự học 30 ngày</h4>
+          <p class="muted">Từ hỗn loạn đến hệ thống: checklist, lịch học, và cách chống quá tải thông tin.</p>
+          <a href="#" class="btn">Đọc</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Liên hệ</h3>
+          <p class="muted">Gửi lời nhắn để hợp tác, đặt lịch workshop hoặc đề xuất chủ đề bạn muốn đọc.</p>
+          <form name="contact" onsubmit="event.preventDefault(); alert('Cảm ơn bạn! Tin nhắn đã được gửi (demo).'); this.reset();">
+            <div class="row">
+              <input placeholder="Họ và tên" required />
+              <input type="email" placeholder="Email" required />
+            </div>
+            <textarea rows="5" placeholder="Nội dung"></textarea>
+            <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+              <button class="btn primary" type="submit">Gửi</button>
+              <span class="muted">Hoặc email: you@example.com</span>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>FAQ</h3>
+          <ul class="list">
+            <li><strong>Miễn phí triển khai?</strong> – Có: dùng GitHub Pages/Netlify/Cloudflare Pages.</li>
+            <li><strong>Tên miền riêng?</strong> – Có thể trỏ domain .com/.vn về trang miễn phí.</li>
+            <li><strong>SEO?</strong> – Đã có thẻ meta cơ bản. Viết bài đều đặn & đặt tiêu đề rõ.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      © <span id="y"></span> Tên của bạn · Made with ♥ · <a href="#">Chính sách</a>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
